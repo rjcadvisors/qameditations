@@ -129,7 +129,7 @@ I've always maintained that the hardest part of automation is planning the autom
 
 Around 2008 or 2009, following Oracle's acquisition of the Empirix web business unit, I encountered another interesting example of automation getting ahead of its supporting systems.
 
-A team had constructed an impressive infrastructure around the parallel execution of thousands of OpenScript tests. It involved distributed agents, virtual machines, command-line execution, and a substantial amount of automation.
+A large customer had constructed an impressive infrastructure around the parallel execution of thousands of OpenScript tests. It involved distributed agents, virtual machines, command-line execution, and a substantial amount of automation.
 
 They were also experiencing a failure rate of approximately 80 percent.
 
